@@ -1,7 +1,8 @@
 export const site = {
   brand: "Private Browser",
   email: "laszloceo@medsun.store",
-  operator: "",
+  operator: "MED-SUN Korlatolt Felelossegu Tarsasag",
+  address: "Jókai M. utca 8., Balatonlelle, Somogy vármegye 8638, Hungary",
   storeName: "Private Web Browser - Internet",
   appId: "6761774081",
   appUrl: "https://apps.apple.com/app/id6761774081",

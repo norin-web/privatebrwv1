@@ -30,7 +30,7 @@ export function Footer() {
           </div>
         </div>
         <div className="footer-base">
-          <span>© {new Date().getFullYear()} {site.operator || site.brand}</span>
+          <span>© {new Date().getFullYear()} {site.operator}<br />{site.address}</span>
           <button className="back-top" type="button" onClick={() => window.scrollTo({ top: 0, behavior: "instant" })}>Back to top <ArrowUp size={16} aria-hidden="true" /></button>
         </div>
       </div>
