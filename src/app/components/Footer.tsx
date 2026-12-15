@@ -1,6 +1,5 @@
 import { Link } from "react-router-dom";
 import { nav, site } from "../content/site";
-import { legalDocuments } from "../content/legal";
 import { Brand } from "./Header";
 import { ArrowUp } from "lucide-react";
 
@@ -21,8 +20,8 @@ export function Footer() {
             <h2>Help</h2>
             <Link to="/support">Support</Link>
             <Link to="/contact">Feedback</Link>
-            {legalDocuments.privacy.body.trim() && <Link to="/privacy">Privacy Policy</Link>}
-            {legalDocuments.terms.body.trim() && <Link to="/terms">Terms of Use</Link>}
+            <Link to="/privacy">Privacy Policy</Link>
+            <Link to="/terms">Terms of Use</Link>
           </div>
           <div className="footer-group footer-download">
             <h2>Get the app</h2>
