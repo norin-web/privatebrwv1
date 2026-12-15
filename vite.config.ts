@@ -3,7 +3,7 @@ import react from "@vitejs/plugin-react";
 
 export default defineConfig({
   plugins: [react()],
-  // A custom domain requires "/" and a matching public/CNAME.
-  base: "/privatebrwv1/",
+  // If the custom domain is removed, restore "/privatebrwv1/" and remove public/CNAME.
+  base: "/",
   build: { sourcemap: false },
 });
