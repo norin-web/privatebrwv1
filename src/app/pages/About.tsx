@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { site } from "../content/site";
+import { site, screens } from "../content/site";
 import { Phone } from "../components/Phone";
 import { Download } from "../components/Download";
 
@@ -12,8 +12,7 @@ export default function About() {
           <p>A privacy-oriented browser built around simple controls for everyday web browsing.</p>
         </div>
         <div className="about-product">
-          <Phone name="controls.webp" alt="Private Browser home screen with browsing controls" eager />
-          <Phone name="bookmarks.webp" alt="Private Browser bookmarks list" eager />
+          <Phone {...screens.browse} eager />
         </div>
       </section>
       <section className="container about-story">

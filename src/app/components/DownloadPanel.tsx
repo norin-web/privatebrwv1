@@ -1,6 +1,6 @@
 import { Download } from "./Download";
-import { Phone } from "./Phone";
 import { homeContent } from "../content/site";
+import { img } from "../utils/img";
 
 export function DownloadPanel() {
   return (
@@ -11,9 +11,7 @@ export function DownloadPanel() {
           <p>{homeContent.ctaDescription}</p>
           <Download />
         </div>
-        <div className="panel-product">
-          <Phone name="home.webp" alt="Private Browser home screen" />
-        </div>
+        <img className="panel-icon" src={img("/images/app-icon.png")} alt="" width="256" height="256" loading="lazy" />
       </div>
     </section>
   );
